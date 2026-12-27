@@ -1,0 +1,110 @@
+{
+  "mode": "paper",
+  "profile": "usdt-perp",
+  "policy": {
+    "approved": true,
+    "approvedPairs": [
+      {
+        "symbol": "TEST",
+        "strategy": "S",
+        "style": "swing",
+        "venue": "BINANCE_USDM",
+        "minFeeBps": 5,
+        "minSlipBps": 5
+      }
+    ],
+    "knownSymbols": [
+      "TEST",
+      "OTHER",
+      "X1",
+      "X2",
+      "X3"
+    ],
+    "tradeRisk": 3,
+    "totalRisk": 3,
+    "dailyLimit": 3,
+    "drawdownPct": 10,
+    "lossLimit": 45,
+    "maxPositions": 3,
+    "exposurePct": 100,
+    "spreadBps": 30,
+    "minRR": 1,
+    "feeBps": 5,
+    "slipBps": 6,
+    "gapBps": 100,
+    "sizeWithGap": false,
+    "fundingBps": 1,
+    "fundingPeriods": 84,
+    "fixedFee": 0,
+    "claimTolerancePct": 0.5
+  },
+  "state": {
+    "at": "2026-12-27T08:00:00.000Z",
+    "reconciled": true,
+    "entryEnabled": true,
+    "equity": 300,
+    "original": 300,
+    "high": 300,
+    "cash": 300,
+    "dailyLoss": 0,
+    "openRisk": 0,
+    "positions": [],
+    "accountCurrency": "AED",
+    "quoteCurrency": "USDT",
+    "fx": 3.6725,
+    "fxAt": "2026-12-27T08:00:00.000Z"
+  },
+  "market": {
+    "symbol": "TEST",
+    "at": "2026-12-27T08:00:00.000Z",
+    "verified": true,
+    "status": "TRADING",
+    "bid": 9.99,
+    "ask": 10,
+    "qtyStep": 0.1,
+    "tickSize": 0.001,
+    "minQty": 0.1,
+    "maxQty": 100,
+    "minNotional": 1,
+    "maxExecutableNotional": 100,
+    "bidQty": 100,
+    "askQty": 100,
+    "session": null,
+    "venue": "BINANCE_USDM",
+    "reduceOnlyMinNotionalExempt": true
+  },
+  "trade": {
+    "symbol": "TEST",
+    "strategy": "S",
+    "style": "swing",
+    "side": "long",
+    "leverage": 1,
+    "quantity": 1.5,
+    "stop": 9.8,
+    "stopDistance": 0.2,
+    "targets": [
+      {
+        "price": 10.2,
+        "quantity": 0.5
+      },
+      {
+        "price": 10.6,
+        "quantity": 0.5
+      },
+      {
+        "price": 11,
+        "quantity": 0.5
+      }
+    ],
+    "claimedRisk": 1.6847435465250038,
+    "reduceOnlyExits": true
+  },
+  "news": {
+    "at": "2026-12-27T08:00:00.000Z",
+    "verified": true,
+    "from": "2026-12-27T06:00:00.000Z",
+    "to": "2026-12-27T13:00:00.000Z",
+    "events": []
+  },
+  "correlations": []
+}
